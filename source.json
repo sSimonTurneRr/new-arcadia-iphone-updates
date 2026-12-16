@@ -2,15 +2,25 @@
     "name":  "New Arcadia",
     "subtitle":  "Personal iPhone updates",
     "description":  "Install New Arcadia and get new builds through SideStore.",
-    "iconURL":  "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.1.0/icon.png",
+    "iconURL":  "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.2.0/icon.png",
     "apps":  [
                  {
                      "name":  "New Arcadia",
                      "bundleIdentifier":  "app.newarcadia.personal",
                      "developerName":  "New Arcadia",
                      "localizedDescription":  "Persistent, AI-powered social simulation client for iPhone with live Thinking activity, timeline controls, world editing, and David\u0027s Phone.",
-                     "iconURL":  "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.1.0/icon.png",
+                     "iconURL":  "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.2.0/icon.png",
                      "versions":  [
+                                      {
+                                          "version":  "1.2.0",
+                                          "buildVersion":  "6",
+                                          "date":  "2026-12-16",
+                                          "downloadURL":  "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.2.0/New-Arcadia.ipa",
+                                          "size":  520194,
+                                          "sha256":  "03d0eb21f16dde3a249e38ffef0049474877ef9c018ddf935cbd00760e744dc9",
+                                          "minOSVersion":  "17.0",
+                                          "localizedDescription":  "Loads private character portraits from authenticated Supabase Storage, adds Version/Build display in Menu, Generation and Login, adds unread Phone badge, Stop/Cancel generation button, idempotent retry recovery, inline archived branch switcher, Copy response, quick model picker, and UI/API bug fixes."
+                                      },
                                       {
                                           "version":  "1.1.0",
                                           "buildVersion":  "2",
