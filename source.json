@@ -2,15 +2,25 @@
   "name": "New Arcadia",
   "subtitle": "Personal iPhone updates",
   "description": "Install New Arcadia and get new builds through SideStore.",
-  "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.4.0/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.4.1/icon.png",
   "apps": [
     {
       "name": "New Arcadia",
       "bundleIdentifier": "app.newarcadia.personal",
       "developerName": "New Arcadia",
-      "localizedDescription": "Persistent, AI-powered social simulation client for iPhone with live Thinking activity, timeline controls, world editing, and David\u2019s Phone.",
-      "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.4.0/icon.png",
+      "localizedDescription": "Persistent, AI-powered social simulation client for iPhone with live Thinking activity, timeline controls, world editing, and David's Phone.",
+      "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.4.1/icon.png",
       "versions": [
+        {
+          "version": "1.4.1",
+          "buildVersion": "10",
+          "date": "2026-12-17",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/new-arcadia-iphone-updates/main/builds/1.4.1/New-Arcadia.ipa",
+          "size": 738642,
+          "sha256": "d1e4dc01d5bd0c05ee043545a623c8292bed252610216144c2fa1c98b61daa61",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Thinking opens live with scene context, memories and available provider summaries. Reading position is preserved when a reply is saved."
+        },
         {
           "version": "1.4.0",
           "buildVersion": "9",
